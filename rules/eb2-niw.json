@@ -1,0 +1,11 @@
+{
+  "visa": "eb2-niw",
+  "name": "EB-2 NIW (national interest waiver)",
+  "source": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
+  "minMet": 3,
+  "criteria": [
+    { "id": "merit-importance", "title": "Proposed endeavor has substantial merit and national importance", "description": "The person's proposed work has substantial merit and national importance to the United States, such as economic, health, technological, educational, or cultural benefit." },
+    { "id": "well-positioned", "title": "Well positioned to advance the endeavor", "description": "The person is well positioned to advance the proposed endeavor, shown by education, skills, track record of success, a plan, progress, and interest from relevant parties." },
+    { "id": "balance-waiver", "title": "On balance, waiving the job offer benefits the U.S.", "description": "It would be beneficial to the United States to waive the job offer and labor certification requirements, e.g. because the work is urgent or a labor certification would be impractical." }
+  ]
+}

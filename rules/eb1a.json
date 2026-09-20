@@ -1,0 +1,18 @@
+{
+  "visa": "eb1a",
+  "name": "EB-1A (extraordinary ability green card)",
+  "source": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1",
+  "minMet": 3,
+  "criteria": [
+    { "id": "awards", "title": "Nationally or internationally recognized prizes or awards", "description": "Receipt of lesser nationally or internationally recognized prizes or awards for excellence in the field." },
+    { "id": "membership", "title": "Membership in associations requiring outstanding achievement", "description": "Membership in associations in the field that require outstanding achievements of their members." },
+    { "id": "published-about", "title": "Published material about you", "description": "Published material about the person in professional or major trade publications or other major media, relating to their work." },
+    { "id": "judging", "title": "Judging the work of others", "description": "Participation, individually or on a panel, as a judge of the work of others in the same or an allied field." },
+    { "id": "contributions", "title": "Original contributions of major significance", "description": "Evidence of original scientific, scholarly, artistic, athletic, or business-related contributions of major significance to the field." },
+    { "id": "authorship", "title": "Scholarly articles", "description": "Authorship of scholarly articles in professional or major trade publications or other major media." },
+    { "id": "exhibitions", "title": "Artistic exhibitions or showcases", "description": "Display of the person's work at artistic exhibitions or showcases." },
+    { "id": "critical-role", "title": "Leading or critical role", "description": "Performance in a leading or critical role for organizations that have a distinguished reputation." },
+    { "id": "high-salary", "title": "High salary or remuneration", "description": "Commanding a high salary or other significantly high remuneration for services in relation to others in the field." },
+    { "id": "commercial-success", "title": "Commercial success in the performing arts", "description": "Commercial successes in the performing arts, shown by box office receipts or record, cassette, compact disk, or video sales." }
+  ]
+}

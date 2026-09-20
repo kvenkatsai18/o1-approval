@@ -1,0 +1,16 @@
+{
+  "visa": "o1a",
+  "name": "O-1A (sciences, education, business, athletics)",
+  "source": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement",
+  "minMet": 3,
+  "criteria": [
+    { "id": "awards", "title": "Nationally or internationally recognized prizes or awards", "description": "Receipt of nationally or internationally recognized prizes or awards for excellence in the field." },
+    { "id": "membership", "title": "Membership in associations requiring outstanding achievement", "description": "Membership in associations that require outstanding achievements of their members, judged by recognized experts." },
+    { "id": "published-about", "title": "Published material about you", "description": "Published material in professional or major trade publications or major media about the person and their work." },
+    { "id": "judging", "title": "Judging the work of others", "description": "Participation as a judge of the work of others in the field, individually or on a panel." },
+    { "id": "contributions", "title": "Original contributions of major significance", "description": "Original scientific, scholarly, or business-related contributions of major significance to the field." },
+    { "id": "authorship", "title": "Scholarly articles", "description": "Authorship of scholarly articles in professional journals or other major media." },
+    { "id": "critical-role", "title": "Critical or essential employment", "description": "Employment in a critical or essential capacity for organizations with a distinguished reputation." },
+    { "id": "high-salary", "title": "High salary or remuneration", "description": "A high salary or other remuneration for services compared to others in the field." }
+  ]
+}

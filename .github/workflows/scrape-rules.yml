@@ -1,0 +1,19 @@
+name: Snapshot USCIS rules
+on:
+  schedule: [{ cron: "0 0 1 * *" }]
+  workflow_dispatch:
+permissions: { contents: write, pull-requests: write }
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: npm run scrape
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          title: "Monthly USCIS rules snapshot"
+          commit-message: "chore: update USCIS rules snapshot"
+          branch: rules-snapshot

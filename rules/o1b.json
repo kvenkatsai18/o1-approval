@@ -1,0 +1,14 @@
+{
+  "visa": "o1b",
+  "name": "O-1B (arts, motion picture and television)",
+  "source": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement",
+  "minMet": 3,
+  "criteria": [
+    { "id": "lead-role", "title": "Lead or starring role in distinguished productions", "description": "Performed and will perform in a lead or starring role in productions or events with a distinguished reputation, shown by reviews, advertisements, and the like." },
+    { "id": "recognition", "title": "National or international recognition", "description": "National or international recognition for achievements, shown by critical reviews or other published material in major newspapers, trade journals, or magazines." },
+    { "id": "distinguished-org", "title": "Lead or critical role for distinguished organizations", "description": "Performed and will perform in a lead, starring, or critical role for organizations and establishments that have a distinguished reputation." },
+    { "id": "commercial-success", "title": "Major commercial or critically acclaimed success", "description": "A record of major commercial or critically acclaimed success, shown by box office receipts, ratings, sales, or reviews." },
+    { "id": "expert-recognition", "title": "Significant recognition from experts", "description": "Significant recognition for achievements from organizations, critics, government agencies, or other recognized experts in the field." },
+    { "id": "high-salary", "title": "High salary or remuneration", "description": "A high salary or other substantial remuneration for services in relation to others in the field." }
+  ]
+}
