@@ -39,7 +39,7 @@ export default function Home() {
   return (
     <main className="mx-auto w-full max-w-7xl px-4 py-10 md:px-8 md:py-16">
       <div className="grid grid-cols-1 gap-12 lg:grid-cols-[5fr_7fr] lg:gap-16">
-        <section className="lg:pt-6">
+        <section className="lg:pt-10">
           <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">Threshold</p>
           <h1 className="mt-4 max-w-[16ch] text-4xl font-semibold leading-[1.05] tracking-tighter text-zinc-900 md:text-5xl">
             How close is your record to the bar?
@@ -111,7 +111,7 @@ export default function Home() {
           </form>
         </section>
 
-        <section className="lg:sticky lg:top-10 lg:self-start">
+        <section className="flex flex-col">
           <ResultPanel result={result} error={error} loading={loading} />
         </section>
       </div>

@@ -22,7 +22,7 @@ function Empty() {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
       transition={spring}
-      className="flex min-h-[420px] flex-col justify-between rounded-[2rem] border border-dashed border-zinc-300 p-8 md:p-10"
+      className="flex min-h-[420px] flex-1 flex-col justify-between rounded-[2rem] border border-dashed border-zinc-300 p-8 md:p-10"
     >
       <div>
         <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">Result</p>
@@ -49,7 +49,7 @@ function Loading() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      className="rounded-[2rem] border border-zinc-200/70 bg-white p-8 shadow-[0_20px_40px_-15px_rgba(24,24,27,0.08)] md:p-10"
+      className="flex-1 rounded-[2rem] border border-zinc-200/70 bg-white p-8 shadow-[0_20px_40px_-15px_rgba(24,24,27,0.08)] md:p-10"
       aria-busy="true"
     >
       <div className="flex items-center gap-3 font-mono text-xs uppercase tracking-widest text-zinc-500">
@@ -78,7 +78,7 @@ function ErrorState({ message }: { message: string }) {
       exit={{ opacity: 0 }}
       transition={spring}
       role="alert"
-      className="rounded-[2rem] border border-rose-200 bg-rose-50/60 p-8 md:p-10"
+      className="flex-1 rounded-[2rem] border border-rose-200 bg-rose-50/60 p-8 md:p-10"
     >
       <WarningCircle size={28} weight="regular" className="text-rose-600" />
       <p className="mt-4 text-lg font-medium tracking-tight text-rose-900">The evaluation did not finish.</p>
@@ -98,7 +98,7 @@ function Result({ result }: { result: EvaluationResult }) {
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0 }}
       transition={spring}
-      className="rounded-[2rem] border border-zinc-200/70 bg-white p-8 shadow-[0_20px_40px_-15px_rgba(24,24,27,0.08)] md:p-10"
+      className="flex-1 rounded-[2rem] border border-zinc-200/70 bg-white p-8 shadow-[0_20px_40px_-15px_rgba(24,24,27,0.08)] md:p-10"
     >
       <p className="font-mono text-xs uppercase tracking-widest text-zinc-500">{result.name}</p>
       <div className="mt-6 flex items-baseline gap-1">
