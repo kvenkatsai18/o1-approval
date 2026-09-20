@@ -69,7 +69,9 @@ export async function POST(req: Request) {
   try {
     return Response.json(await evaluateProfile(visa as Visa, profile));
   } catch (e) {
-    console.error("evaluate failed", e);
+    // Log only the error type and status. The full error object embeds the user's submitted text.
+    const err = e as { name?: string; statusCode?: number };
+    console.error("evaluate failed", err.name ?? "Error", err.statusCode ?? "");
     return fail("The evaluation service is busy or unavailable. Please try again in a minute.", 502);
   }
 }

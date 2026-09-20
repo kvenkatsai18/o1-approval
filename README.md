@@ -20,6 +20,7 @@ npm run dev
 | Variable | Purpose | Default |
 |---|---|---|
 | `AI_GATEWAY_API_KEY` | Vercel AI Gateway key | required |
+| `NEXT_PUBLIC_SITE_URL` | public site URL used for share previews | https://visa-approval-rate.vercel.app |
 | `SUNSET_AT` | ISO date after which the API returns 503 | `2026-09-26T00:00:00Z` |
 | `RATE_LIMIT_PER_10MIN` | requests per IP per 10 minutes | 5 |
 | `RATE_LIMIT_PER_DAY` | requests per IP per day | 25 |

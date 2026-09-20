@@ -12,9 +12,7 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-const site = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+const site = process.env.NEXT_PUBLIC_SITE_URL ?? "https://visa-approval-rate.vercel.app";
 
 const title = "Threshold - O-1, EB-1 and EB-2 approval estimator";
 const description =
