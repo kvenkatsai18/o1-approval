@@ -1,0 +1,51 @@
+{
+  "visa": "eb1b",
+  "name": "EB-1B (outstanding professor or researcher)",
+  "source": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-first-preference-eb-1",
+  "minMet": 2,
+  "note": "Requires a permanent job offer from a university, institution of higher education, or private employer, and the employer files the petition.",
+  "required": [
+    {
+      "id": "experience",
+      "title": "At least 3 years of teaching or research experience",
+      "description": "At least three years of experience in teaching and/or research in the academic field."
+    },
+    {
+      "id": "job-offer",
+      "title": "Permanent research or tenure-track job offer",
+      "description": "A job offer for a tenured or tenure-track teaching position, or a comparable permanent research position, at a university, institution of higher education, or qualifying private employer."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "awards",
+      "title": "Major prizes or awards for outstanding achievement",
+      "description": "Receipt of major prizes or awards for outstanding achievement in the academic field."
+    },
+    {
+      "id": "membership",
+      "title": "Membership in associations requiring outstanding achievement",
+      "description": "Membership in associations in the academic field that require their members to demonstrate outstanding achievement."
+    },
+    {
+      "id": "published-about",
+      "title": "Published material about your work",
+      "description": "Published material in professional publications, written by others, about the person's work in the academic field."
+    },
+    {
+      "id": "judging",
+      "title": "Judging the work of others",
+      "description": "Participation, on a panel or individually, as a judge of the work of others in the same or an allied academic field."
+    },
+    {
+      "id": "contributions",
+      "title": "Original scientific or scholarly research contributions",
+      "description": "Original scientific or scholarly research contributions in the academic field."
+    },
+    {
+      "id": "authorship",
+      "title": "Scholarly books or articles",
+      "description": "Authorship of scholarly books or articles in scholarly journals with international circulation in the academic field."
+    }
+  ]
+}

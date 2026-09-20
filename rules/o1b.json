@@ -1,14 +1,44 @@
 {
   "visa": "o1b",
-  "name": "O-1B (arts, motion picture and television)",
+  "name": "O-1B (arts, motion picture, television)",
   "source": "https://www.uscis.gov/working-in-the-united-states/temporary-workers/o-1-visa-individuals-with-extraordinary-ability-or-achievement",
   "minMet": 3,
+  "oneTimeAward": {
+    "id": "significant-award",
+    "title": "Significant national or international award or nomination",
+    "description": "Nomination for, or receipt of, significant national or international awards or prizes in the field, such as an Academy Award, Emmy, Grammy, or Director's Guild Award (8 CFR 214.2(o)(3)(iv)(A) and (v)(A))."
+  },
+  "note": "Also requires a U.S. employer or agent and a consultation from a labor union and, for film and television, a management organization. Comparable evidence is not allowed for motion picture and television.",
   "criteria": [
-    { "id": "lead-role", "title": "Lead or starring role in distinguished productions", "description": "Performed and will perform in a lead or starring role in productions or events with a distinguished reputation, shown by reviews, advertisements, and the like." },
-    { "id": "recognition", "title": "National or international recognition", "description": "National or international recognition for achievements, shown by critical reviews or other published material in major newspapers, trade journals, or magazines." },
-    { "id": "distinguished-org", "title": "Lead or critical role for distinguished organizations", "description": "Performed and will perform in a lead, starring, or critical role for organizations and establishments that have a distinguished reputation." },
-    { "id": "commercial-success", "title": "Major commercial or critically acclaimed success", "description": "A record of major commercial or critically acclaimed success, shown by box office receipts, ratings, sales, or reviews." },
-    { "id": "expert-recognition", "title": "Significant recognition from experts", "description": "Significant recognition for achievements from organizations, critics, government agencies, or other recognized experts in the field." },
-    { "id": "high-salary", "title": "High salary or remuneration", "description": "A high salary or other substantial remuneration for services in relation to others in the field." }
+    {
+      "id": "lead-role",
+      "title": "Lead or starring role in distinguished productions or events",
+      "description": "Performed and will perform services as a lead or starring participant in productions or events with a distinguished reputation, shown by critical reviews, advertisements, publicity, contracts, or endorsements."
+    },
+    {
+      "id": "recognition",
+      "title": "National or international recognition",
+      "description": "National or international recognition for achievements, shown by critical reviews or other published material by or about the person in major newspapers, trade journals, magazines, or other publications."
+    },
+    {
+      "id": "distinguished-org",
+      "title": "Lead or critical role for distinguished organizations",
+      "description": "Performed and will perform in a lead, starring, or critical role for organizations and establishments that have a distinguished reputation, shown by articles, publications, or testimonials."
+    },
+    {
+      "id": "commercial-success",
+      "title": "Major commercial or critically acclaimed success",
+      "description": "A record of major commercial or critically acclaimed successes, shown by title, rating, standing in the field, box office receipts, ratings, and other reported achievements."
+    },
+    {
+      "id": "expert-recognition",
+      "title": "Significant recognition from organizations, critics or experts",
+      "description": "Significant recognition for achievements from organizations, critics, government agencies, or other recognized experts in the field, in testimonials that show the author's authority and knowledge."
+    },
+    {
+      "id": "high-salary",
+      "title": "High salary or remuneration",
+      "description": "Commanded, or will command, a high salary or other substantial remuneration for services in relation to others in the field, shown by contracts or other reliable evidence."
+    }
   ]
 }

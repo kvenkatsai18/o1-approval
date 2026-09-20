@@ -2,10 +2,29 @@
   "visa": "eb2-niw",
   "name": "EB-2 NIW (national interest waiver)",
   "source": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
-  "minMet": 3,
-  "criteria": [
-    { "id": "merit-importance", "title": "Proposed endeavor has substantial merit and national importance", "description": "The person's proposed work has substantial merit and national importance to the United States, such as economic, health, technological, educational, or cultural benefit." },
-    { "id": "well-positioned", "title": "Well positioned to advance the endeavor", "description": "The person is well positioned to advance the proposed endeavor, shown by education, skills, track record of success, a plan, progress, and interest from relevant parties." },
-    { "id": "balance-waiver", "title": "On balance, waiving the job offer benefits the U.S.", "description": "It would be beneficial to the United States to waive the job offer and labor certification requirements, e.g. because the work is urgent or a labor certification would be impractical." }
-  ]
+  "minMet": 0,
+  "note": "The three national-interest tests come from Matter of Dhanasar. USCIS looks at the totality of the evidence, and the endeavor you propose matters as much as your record.",
+  "required": [
+    {
+      "id": "baseline",
+      "title": "Advanced degree or exceptional ability",
+      "description": "Holds an advanced degree (or a bachelor's plus five years of progressive experience), or has exceptional ability meeting at least 3 of the 6 EB-2 criteria, related to the proposed endeavor."
+    },
+    {
+      "id": "merit-importance",
+      "title": "Endeavor has substantial merit and national importance",
+      "description": "The proposed endeavor has substantial merit and national importance to the United States, such as economic, health, technological, educational, or cultural benefit."
+    },
+    {
+      "id": "well-positioned",
+      "title": "Well positioned to advance the endeavor",
+      "description": "The person is well positioned to advance the proposed endeavor, shown by education, skills, knowledge, a record of success, a plan, progress, and interest from relevant parties."
+    },
+    {
+      "id": "balance-waiver",
+      "title": "Waiving the job offer benefits the U.S. on balance",
+      "description": "On balance, it would benefit the United States to waive the job offer and labor certification requirements, for example because the work is urgent or labor certification would be impractical."
+    }
+  ],
+  "criteria": []
 }

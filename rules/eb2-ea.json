@@ -1,0 +1,46 @@
+{
+  "visa": "eb2-ea",
+  "name": "EB-2 (advanced degree or exceptional ability)",
+  "source": "https://www.uscis.gov/working-in-the-united-states/permanent-workers/employment-based-immigration-second-preference-eb-2",
+  "minMet": 3,
+  "note": "Usually requires a U.S. employer job offer and a DOL-certified labor certification (PERM), unless a national interest waiver is granted. An advanced degree alone can qualify without these six criteria.",
+  "required": [
+    {
+      "id": "exceptional-overall",
+      "title": "Expertise significantly above that ordinarily encountered",
+      "description": "Overall, a degree of expertise significantly above that ordinarily encountered in the sciences, arts, or business."
+    }
+  ],
+  "criteria": [
+    {
+      "id": "degree",
+      "title": "Relevant degree, diploma or certificate",
+      "description": "An official academic record showing a degree, diploma, certificate, or similar award from a college, university, school, or other institution of learning relating to the area of exceptional ability."
+    },
+    {
+      "id": "experience",
+      "title": "At least ten years of full-time experience",
+      "description": "Letters from current or former employers documenting at least ten years of full-time experience in the occupation."
+    },
+    {
+      "id": "license",
+      "title": "License or certification",
+      "description": "A license to practice the profession or certification for a particular profession or occupation."
+    },
+    {
+      "id": "salary",
+      "title": "Salary that demonstrates exceptional ability",
+      "description": "Evidence that the person has commanded a salary or other remuneration for services that demonstrates exceptional ability."
+    },
+    {
+      "id": "membership",
+      "title": "Professional association membership",
+      "description": "Membership in professional associations."
+    },
+    {
+      "id": "recognition",
+      "title": "Recognition from peers, government or organizations",
+      "description": "Recognition for achievements and significant contributions to the industry or field by peers, governmental entities, or professional or business organizations."
+    }
+  ]
+}
